@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Página Personal</title>
+  <!-- Vinculamos el CSS -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- Vinculamos el JS -->
+  <script src="script.js" defer></script>
+  <!-- AOS (Animate On Scroll) -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+<body>
+  
+  <!-- 🔹 Encabezado y menú de navegación -->
+  <header>
+    <nav class="menu">
+      <button id="toggle-dark" class="btn-icon">🌙</button>
+      <h1 class="typing">🌐 Mi Web</h1>
+      <ul>
+        <li><a href="#acerca">Acerca de mí</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 🔹 Contenido principal -->
+  <main id="seccion-principal">
+
+    <!-- Sección Acerca de mí -->
+    <section id="acerca" class="seccion-1">
+      <div class="acerca-de">
+        <h2>👋 Acerca de mí</h2>
+        <p class="parrafo1">¡Bienvenido a mi página! Aquí aprenderás más sobre mí.</p>
+        <p class="parrafo2">
+  Me llamo <strong>Estiven Hernández</strong>, tengo 18 años y soy de <strong>Soledad, Atlántico</strong>. Actualmente estudio <strong>Análisis y Desarrollo de Software</strong>, una carrera que me apasiona porque me permite explorar mi curiosidad, aprender cosas nuevas todos los días y construir soluciones reales con código.  
+  <br><br>
+  Me gusta escuchar música mientras estudio o trabajo, ya que me ayuda a concentrarme y a fluir mejor con mis deberes. Soy una persona muy autodidacta y motivada por el conocimiento, y tengo claro mi objetivo: <strong>convertirme en un gran programador</strong> y seguir creciendo en este mundo tecnológico que tanto me inspira. 🚀
+</p>
+          <em>lo que quieras contar de ti</em>. 🚀
+        </p>
+      </div>
+      <div class="acerca-imagen">
+        <!-- Cambia esta imagen por una tuya -->
+        <img src="assets/hero-img.png" alt="Foto personal">
+      </div>
+    </section>
+
+      
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section id="contacto" class="seccion-3">
+      <h2>📩 Contáctame</h2>
+      <form>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" placeholder="Estiven Hernandez" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="yovngsteven22@gmail.com" required>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- 🔹 Pie de página -->
+  <footer>
+    <h3>🙌 Gracias por visitar mi página</h3>
+    <p>© 2025 - Mi Web Personal</p>
+  </footer>
+  <script>
+  AOS.init(); // Inicializa AOS
+</script>
+
+</body>
+</html>
